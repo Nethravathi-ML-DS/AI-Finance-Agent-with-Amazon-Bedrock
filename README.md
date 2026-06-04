@@ -5,7 +5,6 @@
 **Project Link:** [View Project](http://learn.nextwork.org/projects/aws-genai-bedrock-agent)
 
 **Author:** Nethravathi  
-**Email:** nethravathi0121789@gmail.com
 
 ---
 
